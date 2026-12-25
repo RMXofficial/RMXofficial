@@ -1,6 +1,6 @@
 # Boris Goshevski
 
-> **About these projects:** they are personal portfolio projects, built to show how I design and write software. They are not commercial products or client work, and the data in them is demo data.
+> **About the repositories:** the ones listed under Selected projects are personal portfolio projects, and the data in them is demo data.
 
 **Full-Stack & AI Engineer** · North Macedonia
 
@@ -18,6 +18,10 @@ Most of my professional work since 2024 is in private company repositories, so i
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
+## Axios MK
+
+[Axios MK](https://axiosmk.shop) is a sales platform for local businesses in Macedonia: it finds potential clients, analyses them and creates personalised demo pages. It has clients, including [Gymmers](https://gymmers.axiosmk.shop) in Skopje. The source code is private.
 
 ## Selected projects
 
