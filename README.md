@@ -27,6 +27,7 @@ Most of my professional work since 2024 is in private company repositories, so i
 
 | Project | What it is | Stack |
 |---|---|---|
+| [trimatch](https://github.com/RMXofficial/trimatch) | Three-way matching of purchase orders, goods receipts and supplier invoices, with approval workflow and a T-SQL report | C#, ASP.NET Core, SQL Server, Angular |
 | [gearshelf](https://github.com/RMXofficial/gearshelf) | Equipment rental with deposits: booking lifecycle, overlap protection, idempotent settlement, Claude-based request assistant with an eval set | React, Fastify, SQLite, Claude API |
 | [wardrobe](https://github.com/RMXofficial/wardrobe) | AI stylist PWA: clothing catalogue and outfit suggestions | Angular, Express, SQLite, Claude API |
 | [sala](https://github.com/RMXofficial/sala) | Café and restaurant operations: orders, stock, shifts, invoice OCR, table occupancy detection | Angular, Node.js, SQLite, ONNX |
