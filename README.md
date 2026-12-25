@@ -6,6 +6,8 @@
 
 I build web applications end to end with TypeScript, Angular and Node.js. Professionally I have worked on banking software since 2024. AI coding agents are part of my daily workflow; I stay responsible for design, correctness and security.
 
+Most of my professional work since 2024 is in private company repositories, so it does not appear on my contribution graph.
+
 [LinkedIn](https://www.linkedin.com/in/boris-gosevski) · [Portfolio](https://boris-goshevski.vercel.app)
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
