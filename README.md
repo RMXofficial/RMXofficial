@@ -1,0 +1,36 @@
+# Boris Goshevski
+
+> **About these projects:** they are personal portfolio projects, built to show how I design and write software. They are not commercial products or client work, and the data in them is demo data.
+
+**Full-Stack & AI Engineer** · North Macedonia
+
+I build web applications end to end with TypeScript, Angular and Node.js. Professionally I have worked on banking software since 2024. AI coding agents are part of my daily workflow; I stay responsible for design, correctness and security.
+
+[LinkedIn](https://www.linkedin.com/in/boris-gosevski) · [Portfolio](https://boris-goshevski.vercel.app)
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-0F0F11?logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
+## Selected projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [gearshelf](https://github.com/RMXofficial/gearshelf) | Equipment rental with deposits: booking lifecycle, overlap protection, idempotent settlement, Claude-based request assistant with an eval set | React, Fastify, SQLite, Claude API |
+| [wardrobe](https://github.com/RMXofficial/wardrobe) | AI stylist PWA: clothing catalogue and outfit suggestions | Angular, Express, SQLite, Claude API |
+| [sala](https://github.com/RMXofficial/sala) | Café and restaurant operations: orders, stock, shifts, invoice OCR, table occupancy detection | Angular, Node.js, SQLite, ONNX |
+| [workmers](https://github.com/RMXofficial/workmers) | Diploma project: time tracking with rotating HMAC QR codes, kiosk mode and payroll export | Angular, Express, MySQL |
+| [fitpulse](https://github.com/RMXofficial/fitpulse) | Self-hosted fitness dashboard with explainable recovery and strain estimates | Node.js, vanilla JS, SQLite |
+
+**Team project:** [DnevnicaMk](https://github.com/DarkoDonev/DnevnicaMk), a student jobs platform with AI-based GitHub profile evaluation, built with Darko Donev.
+
+## What I work on
+
+- **Backend:** REST APIs, webhooks, queues, authentication and permissions, status workflows
+- **Frontend:** Angular and React, internationalisation, forms and dashboards
+- **AI:** LLM APIs, structured output, evaluation sets, MCP and agent tooling
