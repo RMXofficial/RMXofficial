@@ -1,6 +1,6 @@
 # Boris Goshevski
 
-> **About the repositories:** the ones listed under Selected projects are personal portfolio projects, and the data in them is demo data.
+> **About the repositories:** the public ones listed under Selected projects are personal portfolio projects, and the data in them is demo data.
 
 **Full-Stack & AI Engineer** · North Macedonia
 
@@ -32,6 +32,7 @@ Most of my professional work since 2024 is in private company repositories, so i
 | [sala](https://github.com/RMXofficial/sala) | Café and restaurant operations: orders, stock, shifts, invoice OCR, table occupancy detection | Angular, Node.js, SQLite, ONNX |
 | [workmers](https://github.com/RMXofficial/workmers) | Diploma project: time tracking with rotating HMAC QR codes, kiosk mode and payroll export | Angular, Express, MySQL |
 | [fitpulse](https://github.com/RMXofficial/fitpulse) | Self-hosted fitness dashboard with explainable recovery and strain estimates | Node.js, vanilla JS, SQLite |
+| [Gymmers](https://gymmers.axiosmk.shop) | Gym management platform with accounts and role-based access (built on a team codebase, source private) | Angular, Express, Sequelize, MySQL |
 
 **Team project:** [DnevnicaMk](https://github.com/DarkoDonev/DnevnicaMk), a student jobs platform with AI-based GitHub profile evaluation, built with Darko Donev.
 
