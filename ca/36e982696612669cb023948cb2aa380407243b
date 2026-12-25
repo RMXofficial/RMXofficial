@@ -1,0 +1,14 @@
+README.md
+  h_97390d7174e1de 3,35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ca36e982696612669cb023948cb2aa380407243b",
+  "prompts": {},
+  "humans": {
+    "h_97390d7174e1de": {
+      "author": "Boris Goshevski <94558903+RMXofficial@users.noreply.github.com>"
+    }
+  }
+}
