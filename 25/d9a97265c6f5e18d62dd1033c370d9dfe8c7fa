@@ -1,0 +1,19 @@
+README.md
+  s_39b383e77dd983::t_edc57c8f76ebf8 36-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "25d9a97265c6f5e18d62dd1033c370d9dfe8c7fa",
+  "prompts": {},
+  "sessions": {
+    "s_39b383e77dd983": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7bd943be-7fab-45c3-8a0b-db9d6b6aa540",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Boris Goshevski <94558903+RMXofficial@users.noreply.github.com>"
+    }
+  }
+}
