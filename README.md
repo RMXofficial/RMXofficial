@@ -33,6 +33,11 @@ Most of my professional work since 2024 is in private company repositories, so i
 | [sala](https://github.com/RMXofficial/sala) | Café and restaurant operations: orders, stock, shifts, invoice OCR, table occupancy detection | Angular, Node.js, SQLite, ONNX |
 | [workmers](https://github.com/RMXofficial/workmers) | Diploma project: time tracking with rotating HMAC QR codes, kiosk mode and payroll export | Angular, Express, MySQL |
 | [fitpulse](https://github.com/RMXofficial/fitpulse) | Self-hosted fitness dashboard with explainable recovery and strain estimates | Node.js, vanilla JS, SQLite |
+| [clinic-booking](https://github.com/RMXofficial/clinic-booking) | Clinic booking built from a written spec: three roles, row-level security, no overlapping visits, signed payment webhooks | Next.js, PostgreSQL, Playwright |
+| [records-assistant](https://github.com/RMXofficial/records-assistant) | Assistant over fictional clinic records: permission filter before retrieval, checked quotes, 250-question eval gate | Python, FastAPI, SQLite |
+| [booking-automation](https://github.com/RMXofficial/booking-automation) | Appointment booking with n8n: form, message agent, reminders and failure alerts | n8n, TypeScript, SQLite |
+| [soc-home-lab](https://github.com/RMXofficial/soc-home-lab) | Isolated security lab: log detector with readable rules and an investigation of a simulated incident | Python, Docker |
+| [clinic-growth](https://github.com/RMXofficial/clinic-growth) | Three small sites, a measured before/after page audit and a marketing funnel ([live](https://rmxofficial.github.io/clinic-growth/)) | HTML, CSS, Playwright, Lighthouse |
 | [Gymmers](https://gymmers.axiosmk.shop) | Gym management platform with accounts and role-based access (built on a team codebase, source private) | Angular, Express, Sequelize, MySQL |
 
 **Team project:** [DnevnicaMk](https://github.com/DarkoDonev/DnevnicaMk), a student jobs platform with AI-based GitHub profile evaluation, built with Darko Donev.
